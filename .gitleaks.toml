@@ -1,0 +1,6 @@
+# Usa todas as regras padrão do gitleaks, sem exceções.
+# Rodar localmente: gitleaks detect --redact
+title = "EmpendaTec"
+
+[extend]
+useDefault = true

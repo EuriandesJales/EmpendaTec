@@ -1,0 +1,20 @@
+# Segredos e configuração local
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Ambiente e caches do Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store

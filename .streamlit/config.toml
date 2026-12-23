@@ -1,0 +1,14 @@
+[server]
+# Só este computador acessa o app: ele mostra dados do negócio e não tem login.
+address = "localhost"
+# Sem isto, a primeira execução para no terminal pedindo um e-mail.
+showEmailPrompt = false
+# Em MB. O data_loader aplica um limite por arquivo ainda menor.
+maxUploadSize = 1
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# Esconde o botão "Deploy", que publicaria o app e os dados na internet.
+toolbarMode = "viewer"

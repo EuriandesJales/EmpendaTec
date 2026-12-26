@@ -1,3 +1,10 @@
+<img src="docs/imagens/banner.webp" alt="EmpendaTec" width="100%">
+
+![Python](https://img.shields.io/badge/Python-211A3D?style=flat-square&logo=python&logoColor=FFD43B)
+![CrewAI](https://img.shields.io/badge/CrewAI-211A3D?style=flat-square&logo=crewai&logoColor=FF5A50)
+![Streamlit](https://img.shields.io/badge/Streamlit-211A3D?style=flat-square&logo=streamlit&logoColor=FF4B4B)
+[![Licença MIT](https://img.shields.io/badge/Licença-MIT-A78BFA?style=flat-square&labelColor=211A3D)](LICENSE)
+
 # EmpendaTec
 
 Assistente com agentes de IA para o dia a dia de microempreendedores (MEI/ME).
@@ -7,7 +14,7 @@ divulgação e tarefas repetitivas em linguagem simples.
 ## Origem
 
 Nasceu como prova de conceito individual para a **Liga Jovem**, competição de
-ensino técnico, e foi até a 1ª etapa. Depois foi reestruturado para estudo e
+ensino técnico. Depois foi reestruturado para estudo e
 portfólio. O projeto está em fase de arquivamento: funciona, mas não é um
 produto com suporte.
 
